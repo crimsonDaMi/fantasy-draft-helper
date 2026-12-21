@@ -12,20 +12,20 @@
     "lint": "oxlint --type-aware src"
   },
   "dependencies": {
-    "@fastify/cookie": "^11.1.5",
-    "@fastify/cors": "^11.4.1",
-    "@fastify/multipart": "^10.1.8",
+    "@fastify/cookie": "^11.1.6",
+    "@fastify/cors": "^11.4.3",
+    "@fastify/multipart": "^10.1.10",
     "@fastify/static": "^10.1.10",
     "csv-parse": "^7.0.3",
-    "fastify": "^5.12.8",
+    "fastify": "^5.12.10",
     "zod": "^4.6.7"
   },
   "devDependencies": {
-    "@types/node": "^24.19.2",
-    "oxlint": "^1.92.0",
-    "oxlint-tsgolint": "^7.0.2006",
-    "tsx": "^4.23.15",
-    "typescript": "~7.0.2",
-    "vitest": "^5.1.0"
+    "@types/node": "^24.19.5",
+    "oxlint": "^1.98.0",
+    "oxlint-tsgolint": "^7.1.2000",
+    "tsx": "^4.23.16",
+    "typescript": "~7.1.2",
+    "vitest": "^5.1.2"
   }
 }
